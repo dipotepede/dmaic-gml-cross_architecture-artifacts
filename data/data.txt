@@ -1,0 +1,3 @@
+# Pointers to public Kaggle Cassava corpus
+
+https://www.kaggle.com/c/cassava-leaf-disease-classification
