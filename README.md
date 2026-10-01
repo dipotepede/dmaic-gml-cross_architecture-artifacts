@@ -1,0 +1,1 @@
+# dmaic-gml-cross_architecture-artifacts
